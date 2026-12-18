@@ -422,10 +422,19 @@ body.nav-open {
   flex-shrink: 0;
 }
 
-.brand img {
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 22px;
+}
+
+.brand-logo-dark,
+html.dark .brand-logo-light {
+  display: none;
+}
+
+html.dark .brand-logo-dark {
+  display: block;
 }
 
 .site-nav {
@@ -605,11 +614,6 @@ html.dark .theme-toggle .icon-moon {
 @media (max-width: 400px) {
   .hero-actions .btn {
     flex: 1 1 100%;
-  }
-
-  /* The mark alone carries the brand; the link keeps its accessible name. */
-  .brand-name {
-    display: none;
   }
 }
 

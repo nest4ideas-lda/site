@@ -4,7 +4,7 @@
 
   Regenerate after changing the tagline or the brand colours:
 
-    "$HOME/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell" \
+    "$HOME/Library/Caches/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-mac-arm64/chrome-headless-shell" \
       --headless --hide-scrollbars --window-size=1200,630 \
       --screenshot=assets/img/og-card.png \
       "file://$PWD/scripts/og-card.html"
@@ -49,22 +49,10 @@
         background: #c9a15c;
       }
 
-      .top {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-      }
-
       .top img {
-        width: 52px;
-        height: 52px;
-        border-radius: 13px;
-      }
-
-      .top span {
-        font-size: 28px;
-        font-weight: 600;
-        letter-spacing: -0.02em;
+        display: block;
+        width: auto;
+        height: 44px;
       }
 
       .mid {
@@ -103,8 +91,7 @@
   <body>
     <div class="rule"></div>
     <div class="top">
-      <img src="../assets/img/favicon.svg" alt="" />
-      <span>Nest4Ideas</span>
+      <img src="../assets/img/logo-dark.png" alt="" />
     </div>
     <div class="mid">
       <h1>Contabilidade que te dá <em>clareza para decidir</em>.</h1>
